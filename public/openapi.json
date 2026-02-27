@@ -1,0 +1,33 @@
+﻿{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Documentation Portal API",
+    "version": "1.0.0"
+  },
+  "servers": [{ "url": "http://localhost:3000" }],
+  "paths": {
+    "/api/search": {
+      "get": {
+        "summary": "Search index",
+        "responses": {
+          "200": {
+            "description": "Search items",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "items": {
+                      "type": "array",
+                      "items": { "type": "object" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

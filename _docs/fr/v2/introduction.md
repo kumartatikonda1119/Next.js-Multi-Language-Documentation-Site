@@ -1,0 +1,23 @@
+﻿---
+title: Introduction
+---
+
+# Introduction
+
+Bienvenue sur le portail de documentation en français.
+
+## Overview
+
+Documentation version: v2.
+
+## Code Example
+
+`	s
+export function hello() {
+  return 'hello from fr-v2';
+}
+`
+
+## Next Steps
+
+Continue to the getting started page.
